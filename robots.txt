@@ -4,5 +4,6 @@ sitemap: false
 ---
 User-agent: *
 Disallow: /files/private/
+Disallow: /files/cv.pdf
 
 Sitemap: {{ site.url }}/sitemap.xml
